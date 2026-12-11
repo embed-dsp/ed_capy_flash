@@ -74,7 +74,7 @@ cmake -S . -B build -G Ninja \
     -DBUILD_TESTING=OFF
 
 # Build.
-ninja -C build -j "$(nproc)" $(printf 'apps/%s ' $FILE_LIST)
+ninja -C build -j8 $(printf 'apps/%s ' $FILE_LIST)
 
 # ----------------------------------------
 # Install
